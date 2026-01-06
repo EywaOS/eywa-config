@@ -1,0 +1,11 @@
+[package]
+name = "eywa-config"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+config = { version = "0.14", default-features = false, features = ["toml"] }
+serde = { version = "1.0", features = ["derive"] }
+tracing = "0.1"
+eywa-errors = { path = "../eywa-errors" }
+dotenvy = "0.15"
